@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="for 6"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 04:56:39 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLVJQUUJWNkY7MjAyNi0xMi0xNTswNDo0MDo1NSBUSzsyNzA0"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLVJQUUJWNkY7MjAyNi0xMi0xNTswNDo1NjozOSBUSzsxOzI4MjE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <for variable="i" start="a" end="b" direction="inc" step="1">
+                <if expression="i % 7 == 0">
+                    <then>
+                        <output expression="i &amp; &quot;7 ga bo'linadi&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="i &amp; &quot;yo'q 7 ga bo'linmaydi&quot;" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

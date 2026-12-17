@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="for 1"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 04:34:55 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLVJQUUJWNkY7MjAyNi0xMi0xNTswNDoxNjozNiBUSzsyNzA2"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLVJQUUJWNkY7MjAyNi0xMi0xNTswNDozNDo1NSBUSzs2OzI4MjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end=" 10" direction="inc" step="1">
+                <output expression="5 &amp; &quot;*&quot; &amp; i &amp; &quot;=&quot; &amp; i * 5" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
